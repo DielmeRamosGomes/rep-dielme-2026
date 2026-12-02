@@ -1,0 +1,28 @@
+Na Programação Orientada a Objetos (POO), uma classe é um modelo 
+ou planta que define os dados (atributos) e os comportamentos 
+(métodos) que os objetos criados a partir dela terão. A classe 
+serve como molde, enquanto o objeto é a instância concreta gerada 
+com base nesse molde.
+
+Atributos: características ou estados do objeto (ex.: cor, 
+marca, saldo).
+
+Métodos: ações ou operações que o objeto executa e que podem 
+alterar seu estado (ex.: acelerar(), depositar()).
+
+Construtor: rotina especial usada ao instanciar o objeto para 
+inicializar seus atributos.
+
+• Encapsulamento: esconde detalhes internos e controla o acesso 
+aos atributos por meio de métodos ou modificadores de visibilidade
+(public, private, protected).
+
+• Herança: permite que uma classe filha ("é um") herde atributos 
+e métodos de uma classe pai.
+
+• Polimorfismo: permite que diferentes classes respondam à mesma 
+chamada de método de maneiras próprias.
+
+• Associação: representa o relacionamento ("tem um") entre 
+classes, como um carro associado a uma pessoa
+
