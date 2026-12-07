@@ -4,11 +4,11 @@ from control import Control
 if __name__=='__main__': 
     control = Control()
     def menu():
-        print("1- Cadastre-se")
-        print("Login")
+        print("\n1 - Cadastre-se")
+        print("2 - Login")
     
     def cadastro():
-        nome = input("Digite o Nome: ")
+        nome = input("\nDigite o Nome: ")
         cpf = input("Digite o CPF: ")
         email = input("Digite o E-mail: ")
         telefone = input("Digite o Telefone: ")
@@ -26,6 +26,48 @@ if __name__=='__main__':
             case "1":
                 cliente = cadastro()
                 print(f"\nBem-vindo {cliente.get_nome()}")
+                control.cria_credito(cliente.get_cpf(), 0)
+                menu_credito()
+                opcao = input("\nEscolha: ")
+                menu_acao_credito(opcao, cliente)
             case "2":
                 cliente = login()
                 print(f"\nBem-vindo {cliente.get_nome()}")
+                control.cria_credito(cliente.get_cpf(), 0)
+                opcao = input("\nEscolha: ")
+                menu_acao_credito(opcao, cliente)
+            case _:
+                print("\nOpção inválida!")
+
+    def menu_credito():
+        print("\n1 - Depositar crédito: ")
+        print("2 - Mostrar saldo")
+        print("3 - Lavar roupa")
+        print("4 - secar roupa")
+    
+    def menu_acao_credito(opcao, cliente):
+        match opcao:
+            case "1":
+                saldo = int(input("Digite o valor do saldo: "))
+                control.depositar(cliente.get_cpf(), saldo)
+            case "2":
+                cliente.mostrar_saldo(cliente.get_cpf())
+            case "3":
+                print("Lavando!")
+            case "4":
+                print("Secando!")
+            case _:
+                print("\nOpção inválida!")
+      
+      
+    def menu_principal():
+        while True:
+            menu()
+            opcao = input("\nEscolha: ")
+            menu_acao(opcao)
+            continuar = input("Deseja continuar?: [s, n]: ").lower()
+            if continuar == "n":
+                break              
+                
+menu_principal()        
+                
