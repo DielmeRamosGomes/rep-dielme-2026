@@ -28,4 +28,9 @@ class Cliente:
 
     def set_num_tel(self, num_tel):
         self.__num_tel = num_tel
-        
+    
+    def informacoes(self):
+        print(f"\nNome: {self.get_nome()}")
+        print(f"CPF: {self.get_cpf()}")
+        print(f"E-mail: {self.get_email()}")
+        print(f"Número de Telefone: {self.get_num_tel()}")
