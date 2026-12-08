@@ -1,0 +1,10 @@
+.quadrado {
+    display: flex;
+    margin: 0%;
+    border-style: solid;
+    border-color: red;
+    height: 100px;
+    width: 100px;
+    
+}
+
