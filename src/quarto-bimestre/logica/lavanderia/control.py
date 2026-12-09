@@ -22,11 +22,8 @@ class Control:
     
     def cria_credito(self, cpf, saldo):
         cliente = self.busca_cliente(cpf)
-        credito = Credito(cliente.get_cpf(), 0)
-        self.banco_credito.append({
-            "cpf": cpf,
-            "saldo": 0
-        })
+        credito = Credito(cliente.get_cpf(), saldo)
+        self.banco_credito.append(credito)
     
     def buscar_credito(self, cpf):
         for credito in self.banco_credito:
@@ -36,8 +33,8 @@ class Control:
         
     def depositar(self, cpf, saldo):
         credito = self.buscar_credito(cpf)
-        credito['saldo'] += saldo
+        credito.set_saldo(credito.get_saldo() + saldo)
         
     def mostrar_saldo(self, cpf):
         credito = self.buscar_credito(cpf)
-        credito.get_saldo()
+        print(f"Saldo atual = {credito.get_saldo()}")
