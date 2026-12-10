@@ -37,3 +37,5 @@ class Veiculo(ABC):
         print(f"Marca: {self.get_marca()}")
         print(f"Modelo: {self.get_modelo()}")
         print(f"Cor: {self.get_cor()}")
+
+    

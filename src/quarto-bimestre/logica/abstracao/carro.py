@@ -15,3 +15,10 @@ class Carro(Veiculo):
     def to_string(self):
         super().to_string()
         print(f"Número de portas: {self.get_num_porta()}")
+        
+    def dirigir(self):
+        print(f"Dirigindo o {self.get_nome()}")
+        
+    def parar(self):
+        print(f"Parando o {self.get_nome()}")
+    
